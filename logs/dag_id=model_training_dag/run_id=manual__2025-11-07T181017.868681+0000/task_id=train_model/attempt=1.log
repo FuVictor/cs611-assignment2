@@ -1,0 +1,21 @@
+[2025-11-07T18:10:24.136+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-07T18:10:24.199+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: model_training_dag.train_model manual__2025-11-07T18:10:17.868681+00:00 [queued]>
+[2025-11-07T18:10:24.230+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: model_training_dag.train_model manual__2025-11-07T18:10:17.868681+00:00 [queued]>
+[2025-11-07T18:10:24.231+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-07T18:10:24.293+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): train_model> on 2025-11-07 18:10:17.868681+00:00
+[2025-11-07T18:10:24.311+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'model_training_dag', 'train_model', 'manual__2025-11-07T18:10:17.868681+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/model_training_dag.py', '--cfg-path', '/tmp/tmp4315uamx']
+[2025-11-07T18:10:24.315+0000] {standard_task_runner.py:91} INFO - Job 5: Subtask train_model
+[2025-11-07T18:10:24.317+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=2009) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-11-07T18:10:24.318+0000] {standard_task_runner.py:63} INFO - Started process 2073 to run task
+[2025-11-07T18:10:24.471+0000] {task_command.py:426} INFO - Running <TaskInstance: model_training_dag.train_model manual__2025-11-07T18:10:17.868681+00:00 [running]> on host 26da53d0a9af
+[2025-11-07T18:10:24.646+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='model_training_dag' AIRFLOW_CTX_TASK_ID='train_model' AIRFLOW_CTX_EXECUTION_DATE='2025-11-07T18:10:17.868681+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-07T18:10:17.868681+00:00'
+[2025-11-07T18:10:24.648+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-07T18:10:25.554+0000] {logging_mixin.py:188} INFO - [LABEL] default_flag distribution: {0: 8974}
+[2025-11-07T18:10:25.559+0000] {logging_mixin.py:188} INFO - [WARN] Only one class found in labels. Falling back to DummyClassifier (most_frequent).
+[2025-11-07T18:10:25.562+0000] {logging_mixin.py:188} INFO - [TRAIN] features=9, rows=8974, AUC=None
+[2025-11-07T18:10:25.583+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-11-07T18:10:25.584+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-07T18:10:25.613+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=model_training_dag, task_id=train_model, run_id=manual__2025-11-07T18:10:17.868681+00:00, execution_date=20251107T181017, start_date=20251107T181024, end_date=20251107T181025
+[2025-11-07T18:10:25.697+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-11-07T18:10:25.727+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-07T18:10:25.730+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

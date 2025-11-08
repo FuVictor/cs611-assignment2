@@ -1,0 +1,19 @@
+[2025-11-07T19:57:54.446+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-07T19:57:54.498+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: model_monitoring_dag.monitor_model manual__2025-11-07T19:57:46.986540+00:00 [queued]>
+[2025-11-07T19:57:54.517+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: model_monitoring_dag.monitor_model manual__2025-11-07T19:57:46.986540+00:00 [queued]>
+[2025-11-07T19:57:54.519+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-07T19:57:54.579+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): monitor_model> on 2025-11-07 19:57:46.986540+00:00
+[2025-11-07T19:57:54.597+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'model_monitoring_dag', 'monitor_model', 'manual__2025-11-07T19:57:46.986540+00:00', '--job-id', '20', '--raw', '--subdir', 'DAGS_FOLDER/model_monitoring_dag.py', '--cfg-path', '/tmp/tmphh673p2t']
+[2025-11-07T19:57:54.601+0000] {standard_task_runner.py:91} INFO - Job 20: Subtask monitor_model
+[2025-11-07T19:57:54.608+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=16713) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-11-07T19:57:54.610+0000] {standard_task_runner.py:63} INFO - Started process 16777 to run task
+[2025-11-07T19:57:54.801+0000] {task_command.py:426} INFO - Running <TaskInstance: model_monitoring_dag.monitor_model manual__2025-11-07T19:57:46.986540+00:00 [running]> on host 26da53d0a9af
+[2025-11-07T19:57:55.016+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='model_monitoring_dag' AIRFLOW_CTX_TASK_ID='monitor_model' AIRFLOW_CTX_EXECUTION_DATE='2025-11-07T19:57:46.986540+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-07T19:57:46.986540+00:00'
+[2025-11-07T19:57:55.018+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-07T19:57:55.045+0000] {logging_mixin.py:188} INFO - Need at least 2 prediction files for drift
+[2025-11-07T19:57:55.046+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-11-07T19:57:55.048+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-07T19:57:55.091+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=model_monitoring_dag, task_id=monitor_model, run_id=manual__2025-11-07T19:57:46.986540+00:00, execution_date=20251107T195746, start_date=20251107T195754, end_date=20251107T195755
+[2025-11-07T19:57:55.186+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-11-07T19:57:55.228+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-07T19:57:55.237+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

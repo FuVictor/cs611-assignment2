@@ -1,0 +1,26 @@
+version: "3.8"
+services:
+  airflow:
+    image: apache/airflow:2.9.2
+    container_name: cs611-a2-airflow
+    restart: unless-stopped
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - AIRFLOW__API__AUTH_BACKENDS=airflow.api.auth.backend.basic_auth
+      - _PIP_ADDITIONAL_REQUIREMENTS=
+    ports:
+      - "8080:8080"
+    volumes:
+      - C:\Users\ASUS\Desktop\data\cs611-a2:/opt/airflow
+    #command: >
+      #bash -c "
+      #airflow db init &&
+      #airflow users create --username admin --password admin --firstname a --lastname b --role Admin --email admin@example.com &&
+      #airflow webserver & airflow scheduler"
+    command: >
+      bash -c "
+      pip install --no-cache-dir -r /opt/airflow/requirements.txt &&
+      airflow db init &&
+      airflow users create --username admin --password admin --firstname a --lastname b --role Admin --email admin@example.com &&
+      airflow webserver & airflow scheduler"
+

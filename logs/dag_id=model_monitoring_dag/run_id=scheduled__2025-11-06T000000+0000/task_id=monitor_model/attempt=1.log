@@ -1,0 +1,19 @@
+[2025-11-07T18:24:50.124+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-07T18:24:50.213+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: model_monitoring_dag.monitor_model scheduled__2025-11-06T00:00:00+00:00 [queued]>
+[2025-11-07T18:24:50.230+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: model_monitoring_dag.monitor_model scheduled__2025-11-06T00:00:00+00:00 [queued]>
+[2025-11-07T18:24:50.231+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-07T18:24:50.283+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): monitor_model> on 2025-11-06 00:00:00+00:00
+[2025-11-07T18:24:50.299+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'model_monitoring_dag', 'monitor_model', 'scheduled__2025-11-06T00:00:00+00:00', '--job-id', '12', '--raw', '--subdir', 'DAGS_FOLDER/model_monitoring_dag.py', '--cfg-path', '/tmp/tmpl5ck8heh']
+[2025-11-07T18:24:50.303+0000] {standard_task_runner.py:91} INFO - Job 12: Subtask monitor_model
+[2025-11-07T18:24:50.305+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=4433) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-11-07T18:24:50.306+0000] {standard_task_runner.py:63} INFO - Started process 4497 to run task
+[2025-11-07T18:24:50.458+0000] {task_command.py:426} INFO - Running <TaskInstance: model_monitoring_dag.monitor_model scheduled__2025-11-06T00:00:00+00:00 [running]> on host 26da53d0a9af
+[2025-11-07T18:24:50.666+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='model_monitoring_dag' AIRFLOW_CTX_TASK_ID='monitor_model' AIRFLOW_CTX_EXECUTION_DATE='2025-11-06T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-06T00:00:00+00:00'
+[2025-11-07T18:24:50.667+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-07T18:24:50.691+0000] {logging_mixin.py:188} INFO - Need at least 2 prediction files for drift
+[2025-11-07T18:24:50.691+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-11-07T18:24:50.692+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-07T18:24:50.711+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=model_monitoring_dag, task_id=monitor_model, run_id=scheduled__2025-11-06T00:00:00+00:00, execution_date=20251106T000000, start_date=20251107T182450, end_date=20251107T182450
+[2025-11-07T18:24:50.802+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-11-07T18:24:50.831+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-07T18:24:50.834+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
